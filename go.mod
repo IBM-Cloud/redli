@@ -1,6 +1,6 @@
 module github.com/IBM-Cloud/redli
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/gomodule/redigo v1.9.3
