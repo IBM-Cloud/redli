@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/gomodule/redigo v1.9.3
-	github.com/mattn/go-shellwords v1.0.17
+	github.com/mattn/go-shellwords v1.0.18
 	github.com/mattn/go-isatty v0.0.24
 	github.com/peterh/liner v1.2.3
 	gopkg.in/alecthomas/kingpin.v2 v2.2.6
